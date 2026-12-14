@@ -1,17 +1,10 @@
-IMMERSIVE 3D PORTFOLIO — GITHUB PAGES DEPLOYMENT
+GitHub Pages serves kusalbista.com.np from the root of Design-update.
+Check the Pages settings before changing the publication branch.
 
-1. Extract the ZIP.
-2. Upload every extracted file and folder directly to the ROOT of:
-   https://github.com/Kusalb/kusalb.github.io
-3. Commit the files to the main branch.
-4. In Settings > Pages choose:
-   Source: Deploy from a branch
-   Branch: main
-   Folder: / (root)
+For a local preview, run the following commands from the repository root.
 
-IMPORTANT
-- index.html must be at the repository root.
-- Do not upload the outer extracted folder as a nested directory.
-- Keep CNAME to preserve kusalbista.com.np.
-- No Python, npm, React, Vite, API, server or build process is required.
-- Double-click index.html for a local preview.
+python3 tests/check_site.py
+python3 -m http.server 8000 --bind 127.0.0.1
+
+Open http://127.0.0.1:8000/ and review the site.
+Preserve CNAME and .nojekyll when publishing. No build step is needed.

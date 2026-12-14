@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-AU" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Predicting home energy use | Kusal Bista</title>
+  <meta name="description" content="Compare seven models on household appliance data and explore the trade-offs behind the scores.">
+  <meta name="author" content="Kusal Bista">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://kusalbista.com.np/energy.html">
+  <link rel="icon" href="icon-kb.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Predicting home energy use | Kusal Bista">
+  <meta property="og:description" content="Compare seven models on household appliance data and explore the trade-offs behind the scores.">
+  <meta property="og:url" content="https://kusalbista.com.np/energy.html">
+  <meta property="og:image" content="https://kusalbista.com.np/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kusal Bista, data analyst and AI engineer in Adelaide">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Predicting home energy use | Kusal Bista">
+  <meta name="twitter:description" content="Compare seven models on household appliance data and explore the trade-offs behind the scores.">
+  <meta name="twitter:image" content="https://kusalbista.com.np/assets/preview.jpg">
+  <script>
+    const root = document.documentElement;
+    root.classList.add('js');
+    let preference;
+    try { preference = localStorage.getItem('kb-theme'); } catch {}
+    root.dataset.theme = ['light','dark'].includes(preference) ? preference :
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fonts.css">
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "author": {
+      "@type": "Person",
+      "name": "Kusal Bista",
+      "url": "https://kusalbista.com.np/"
+    },
+    "headline": "Predicting home energy use",
+    "description": "Compare seven models on household appliance data and explore the trade-offs behind the scores.",
+    "url": "https://kusalbista.com.np/energy.html",
+    "image": "https://kusalbista.com.np/assets/preview.jpg"
+  }
+  </script>
+</head>
+<body id="top">
+<a class="skip" href="#main-content">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a href="index.html#top" class="brand" aria-label="Kusal Bista, home"><svg viewBox="0 0 35 34" aria-hidden="true"><path d="M1 3h6v28H1zm8 14L21 3h8L17 17l12 14h-8z" fill="currentColor"/><circle cx="30.5" cy="17" r="3.5" fill="var(--accent)"/></svg><span>Kusal Bista</span></a>
+    <div id="menu"><a href="index.html#projects">Work</a><a href="index.html#github">Research</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a></div>
+    <div class="actions">
+      <button class="round theme" type="button" hidden aria-label="Change colour theme"><svg class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 13.8A9.5 9.5 0 0 1 10.2 2.7a9.5 9.5 0 1 0 11.1 11.1Z"/></svg><svg class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+      <a class="btn compact" href="index.html#contact">Let’s talk <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <button class="round toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu" hidden><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button>
+    </div>
+  </nav>
+</header>
+<main id="main-content">
+  <article class="article wrap">
+    <a class="link" href="index.html#projects"><svg class="icon back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg> All case studies</a>
+    <div class="story-title">
+      <p class="eyebrow"><span>02</span>Forecasting</p>
+      <h1>Predicting home energy use</h1>
+      <p>Python · ARIMA · LSTM</p>
+    </div>
+    <p class="lede">Could I predict how much energy a household’s appliances would use next? I tried seven models. The most useful finding came from checking which data each model had already seen.</p>
+    <h2>Explore the notebook results</h2>
+    <p>Root mean squared error (RMSE) gives more weight to larger misses. Lower values indicate smaller errors on the same evaluation task. These runs used three different ways of testing, so the scores don’t form a single ranking.</p>
+    <figure class="benchmark">
+      <div class="methods" role="group" aria-label="Filter by evaluation method" hidden>
+        <button type="button" aria-pressed="true">All methods</button>
+        <button type="button" aria-pressed="false">Rolling forecast</button>
+        <button type="button" aria-pressed="false">Random split</button>
+        <button type="button" aria-pressed="false">Reused windows</button>
+      </div>
+      <div class="axis"><span>Model and evaluation</span><span>RMSE</span></div>
+      <ul>
+          <li data-method="Rolling forecast"><span>ARIMA<small>Rolling forecast</small></span><i aria-hidden="true" style="--score:60.707%"></i><b>60.71</b></li>
+          <li data-method="Random split"><span>Random forest<small>Random split</small></span><i aria-hidden="true" style="--score:71.313%"></i><b>71.31</b></li>
+          <li data-method="Random split"><span>Gradient boosting<small>Random split</small></span><i aria-hidden="true" style="--score:78.966%"></i><b>78.97</b></li>
+          <li data-method="Random split"><span>Ridge regression<small>Random split</small></span><i aria-hidden="true" style="--score:91.273%"></i><b>91.27</b></li>
+          <li data-method="Random split"><span>Support vector regression<small>Random split</small></span><i aria-hidden="true" style="--score:94.087%"></i><b>94.09</b></li>
+          <li data-method="Reused windows"><span>LSTM<small>Reused windows</small></span><i aria-hidden="true" style="--score:60.608%"></i><b>60.61</b></li>
+          <li data-method="Reused windows"><span>CNN + LSTM<small>Reused windows</small></span><i aria-hidden="true" style="--score:39.284%"></i><b>39.28</b></li>
+      </ul>
+      <figcaption aria-live="polite">The notebook reports seven scores. Only ARIMA used a rolling forecast on later observations.</figcaption>
+    </figure>
+    <script defer src="data.js"></script>
+    <h2>Why the split matters</h2>
+    <p>For ARIMA, I trained on the first 15,788 readings and predicted one step at a time across 3,947 later readings. Each prediction used only the history available at that step.</p>
+    <p>For four regression models I used a random 80/20 split. That tests predictions for individual observations but allows training rows from later dates. The neural network code builds both training and evaluation windows from the same series. Its error estimates can be optimistic.</p>
+    <h2>How I’d choose a model</h2>
+    <p>I’d rerun each model on identical future periods, fit preprocessing only on the past and compare results against a simple prediction that repeats the last reading. I’d also check peak periods separately, when a missed spike matters most.</p>
+    <a class="btn" href="https://github.com/Kusalb/predict_future_energy_use_in_household/blob/main/time_series_energy_prediction_using_ARIMA_LSTM_ConvLSTM.ipynb" target="_blank" rel="noopener">Inspect the notebook <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <div class="next">
+      <span class="small">Next case study</span>
+      <a class="link" href="sentiment.html">Reading hotel reviews at scale <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </article>
+</main>
+<footer class="wrap">
+  <span>© <span id="year">2026</span> Kusal Bista</span>
+  <a href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+</footer>
+</body>
+</html>

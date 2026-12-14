@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'DM Sans';
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url('assets/fonts/dm-sans.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('assets/fonts/space-grotesk.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Italiana';
+  font-weight: 400;
+  font-display: swap;
+  src: url('assets/fonts/italiana.woff2') format('woff2');
+}

@@ -1,56 +1,48 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en-AU" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kusal Bista is an AI Engineer and IT Data Analyst in Adelaide building decision-ready dashboards, data pipelines, machine-learning systems and full-stack data products.">
+  <title>Kusal Bista | Data Analyst &amp; AI Engineer in Adelaide</title>
+  <meta name="description" content="Explore Kusal Bista’s Power BI reporting, aged-care data migration and applied machine learning work in Adelaide, Australia.">
   <meta name="author" content="Kusal Bista">
-  <meta name="theme-color" content="#030814">
-  <meta name="color-scheme" content="dark light">
-
-  <title>Kusal Bista — AI Engineer & IT Data Analyst</title>
-
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://kusalbista.com.np/">
-  <link rel="icon" type="image/svg+xml" href="icon-kb.svg">
+  <link rel="icon" href="icon-kb.svg" type="image/svg+xml">
   <link rel="manifest" href="site.webmanifest">
-
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kusal Bista — AI Engineer & IT Data Analyst">
-  <meta property="og:description" content="Applied AI, business intelligence, data engineering and production-minded analytics.">
+  <meta property="og:title" content="Kusal Bista | Data Analyst &amp; AI Engineer in Adelaide">
+  <meta property="og:description" content="Explore Kusal Bista’s Power BI reporting, aged-care data migration and applied machine learning work in Adelaide, Australia.">
   <meta property="og:url" content="https://kusalbista.com.np/">
-  <meta property="og:image" content="https://kusalbista.com.np/assets/og-image.jpg">
+  <meta property="og:image" content="https://kusalbista.com.np/assets/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kusal Bista — AI Engineer and IT Data Analyst">
-
+  <meta property="og:image:alt" content="Kusal Bista, data analyst and AI engineer in Adelaide">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kusal Bista — AI Engineer & IT Data Analyst">
-  <meta name="twitter:description" content="Applied AI, business intelligence, data engineering and production-minded analytics.">
-  <meta name="twitter:image" content="https://kusalbista.com.np/assets/og-image.jpg">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="styles.css">
-
+  <meta name="twitter:title" content="Kusal Bista | Data Analyst &amp; AI Engineer in Adelaide">
+  <meta name="twitter:description" content="Explore Kusal Bista’s Power BI reporting, aged-care data migration and applied machine learning work in Adelaide, Australia.">
+  <meta name="twitter:image" content="https://kusalbista.com.np/assets/preview.jpg">
   <script>
-    (() => {
-      let stored = null;
-      try { stored = localStorage.getItem("kb-theme"); } catch (_) { /* storage can be unavailable in previews */ }
-      const preferred = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-      document.documentElement.dataset.theme = stored || preferred;
-    })();
+    const root = document.documentElement;
+    root.classList.add('js');
+    let preference;
+    try { preference = localStorage.getItem('kb-theme'); } catch {}
+    root.dataset.theme = ['light','dark'].includes(preference) ? preference :
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="fonts.css">
+  <script src="main.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Kusal Bista",
     "url": "https://kusalbista.com.np/",
-    "image": "https://kusalbista.com.np/assets/kusal-bista.png",
+    "image": "https://kusalbista.com.np/assets/kusal-bista.webp",
     "jobTitle": "IT Data Analyst",
-    "description": "AI Engineer and IT Data Analyst specialising in business intelligence, machine learning, ETL and full-stack data products.",
+    "description": "Adelaide-based data analyst specialising in business intelligence, data engineering and applied AI.",
     "alumniOf": {
       "@type": "CollegeOrUniversity",
       "name": "University of Adelaide"
@@ -75,590 +67,222 @@
       "ETL",
       "Large Language Models",
       "Business Intelligence"
-    ]
+    ],
+    "@id": "https://kusalbista.com.np/#kusal"
   }
   </script>
 </head>
-
-<body class="is-loading">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <div class="intro-gate" id="intro-gate" aria-hidden="true">
-    <div class="intro-core">
-      <span class="intro-ring intro-ring-a"></span>
-      <span class="intro-ring intro-ring-b"></span>
-      <strong>KB</strong>
+<body id="top">
+<a class="skip" href="#main-content">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a href="#top" class="brand" aria-label="Kusal Bista, home"><svg viewBox="0 0 35 34" aria-hidden="true"><path d="M1 3h6v28H1zm8 14L21 3h8L17 17l12 14h-8z" fill="currentColor"/><circle cx="30.5" cy="17" r="3.5" fill="var(--accent)"/></svg><span>Kusal Bista</span></a>
+    <div id="menu"><a href="#projects">Work</a><a href="#github">Research</a><a href="#experience">Experience</a><a href="#about">About</a></div>
+    <div class="actions">
+      <button class="round theme" type="button" hidden aria-label="Change colour theme"><svg class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 13.8A9.5 9.5 0 0 1 10.2 2.7a9.5 9.5 0 1 0 11.1 11.1Z"/></svg><svg class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+      <a class="btn compact" href="#contact">Let’s talk <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <button class="round toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu" hidden><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button>
     </div>
-    <div class="intro-copy"><span>INITIALISING</span><i></i><span>INTELLIGENCE SYSTEM</span></div>
+  </nav>
+</header>
+<main id="main-content">
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap intro">
+      <div class="hero-text">
+        <p class="availability"><span></span>Open to data, BI and applied AI roles</p>
+        <h1 id="name">Kusal Bista<span>.</span></h1>
+        <p class="role">Data Analyst &amp; AI Engineer</p>
+        <p class="lead">I build Power BI dashboards and automate reporting for aged care teams. My research explores energy forecasting and natural language processing.</p>
+        <div class="buttons">
+          <a class="btn" href="#projects">View my work <svg class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn secondary" href="assets/Kusal-Bista-Profile.pdf" download="Kusal-Bista-Resume.pdf"><svg class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download résumé</a>
+        </div>
+        <div class="social">
+          <a class="link" href="https://github.com/Kusalb" target="_blank" rel="noopener"><svg class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 22v-3.5c-4 1.2-4-2-5.5-2.5m12 6v-3.8q0-1.5-1-2.2c3.1-.3 6.5-1.4 6.5-6.4 0-1.5-.5-2.6-1.5-3.6.2-.6.6-2.1-.1-3.7-1.1-.3-3.7 1.1-4.1 1.5a14 14 0 0 0-6.6 0C8.3 3.4 5.7 2 4.6 2.3c-.7 1.6-.3 3.1-.1 3.7A5 5 0 0 0 3 9.6c0 5 3.4 6.1 6.5 6.4a3 3 0 0 0-.5 2.5"/></svg> GitHub <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="https://www.linkedin.com/in/kusal-bista-657422132/" target="_blank" rel="noopener"><svg class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h16q1 0 1 1v16q0 1-1 1H4q-1 0-1-1V4q0-1 1-1M7.5 11v6m0-10v.3M12 17v-6m0 2.8c0-3.5 5-4 5 0V17"/></svg> LinkedIn <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img width="1024" height="1024" fetchpriority="high" src="assets/kusal-bista.webp" alt="Kusal Bista">
+        <figcaption><span><svg class="icon pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Adelaide, Australia</span><time id="clock" hidden></time></figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="metrics" id="impact">
+    <dl class="wrap" aria-label="Career highlights">
+    <div><dt>Years in data and software</dt><dd><svg class="icon brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 12q9 4 18 0M12 13v2"/></svg>8+</dd></div>
+    <div><dt>Care records migrated</dt><dd><svg class="icon database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a8 3 0 1 0 16 0A8 3 0 1 0 4 6M4 6v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg>3,000+</dd></div>
+    <div><dt>Less time on reconciliation</dt><dd><svg class="icon time" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0M12 6v6l4 2.5"/></svg>30%</dd></div>
+    <div><dt>Fewer receivables errors</dt><dd><svg class="icon chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M8 16l4-5 3 2 6-8m-5 0h5v5"/></svg>40%</dd></div>
+    </dl>
   </div>
-
-  <div class="page-noise" aria-hidden="true"></div>
-  <div class="scroll-progress" aria-hidden="true">
-    <b>SCROLL</b>
-    <i></i>
-    <span></span>
-    <output id="scroll-percent">00</output>
-  </div>
-  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
-  <div class="ambient-depth" aria-hidden="true">
-    <span class="ambient-line ambient-line-a"></span>
-    <span class="ambient-line ambient-line-b"></span>
-    <span class="ambient-line ambient-line-c"></span>
-  </div>
-
-  <header class="site-header" id="top">
-    <nav class="nav-shell" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Kusal Bista, home">
-        <span class="brand-mark">KB</span>
-        <span class="brand-dot" aria-hidden="true"></span>
+  <section class="wrap section" id="projects" aria-labelledby="work-title">
+    <p class="eyebrow"><span>01</span>Portfolio</p>
+    <h2 id="work-title">Selected work</h2>
+    <div class="case-grid">
+      <a class="case" href="care-data.html">
+        <div class="thumb care-data" aria-hidden="true"><svg viewBox="0 0 400 184" fill="none" stroke="currentColor" aria-hidden="true"><g opacity=".54"><path d="M0 12 C85 12 90 92 160 92 S210 92 240 92 S310 12 400 12"/><path d="M0 28 C85 28 90 92 160 92 S210 92 240 92 S310 28 400 28"/><path d="M0 44 C85 44 90 92 160 92 S210 92 240 92 S310 44 400 44"/><path d="M0 60 C85 60 90 92 160 92 S210 92 240 92 S310 60 400 60"/><path d="M0 76 C85 76 90 92 160 92 S210 92 240 92 S310 76 400 76"/><path d="M0 92 C85 92 90 92 160 92 S210 92 240 92 S310 92 400 92"/><path d="M0 108 C85 108 90 92 160 92 S210 92 240 92 S310 108 400 108"/><path d="M0 124 C85 124 90 92 160 92 S210 92 240 92 S310 124 400 124"/><path d="M0 140 C85 140 90 92 160 92 S210 92 240 92 S310 140 400 140"/><path d="M0 156 C85 156 90 92 160 92 S210 92 240 92 S310 156 400 156"/><path d="M0 172 C85 172 90 92 160 92 S210 92 240 92 S310 172 400 172"/></g>
+        <circle cx="200" cy="92" r="49" stroke-dasharray="2 6"/><circle cx="200" cy="92" r="39" fill="#0a423d"/>
+        <path d="m184 92 11 11 21-23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="source">eCase</div><div class="target">Epicor</div></div>
+        <div class="summary">
+          <span class="small">Data engineering</span>
+          <h3>Moving 3,000+ care records</h3>
+          <p>How I transferred residential care data from eCase to Epicor and checked it against the source.</p>
+          <strong>Read case study <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong>
+        </div>
       </a>
-
-      <div class="nav-links" id="nav-menu">
-        <a href="#impact">Impact</a>
-        <a href="#projects">Projects</a>
-        <a href="#github">Lab</a>
-        <a href="#experience">Experience</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#about">About</a>
-        <a href="photography.html" rel="noopener" aria-label="Photography portfolio, opens in a new tab">Photography ↗</a>
-
-      </div>
-
-      <div class="nav-actions">
-        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
-          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
-          </svg>
-          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open navigation">
-          <span></span><span></span>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section class="hero section-pad" aria-labelledby="hero-title">
-      <canvas id="neural-canvas" aria-hidden="true"></canvas>
-      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
-      <div class="hero-3d-world" id="hero-3d-world" aria-hidden="true">
-        <div class="world-grid"></div>
-        <div class="data-core">
-          <span class="core-shell core-shell-a"></span>
-          <span class="core-shell core-shell-b"></span>
-          <span class="core-shell core-shell-c"></span>
-          <span class="core-light"></span>
+      <a class="case" href="energy.html">
+        <div class="thumb energy" aria-hidden="true"><svg viewBox="0 0 400 184" aria-hidden="true">
+        <path d="M25 39h350M25 75h350M25 111h350M25 149h350" stroke="currentColor" stroke-dasharray="3 5" opacity=".3"/>
+        <rect x="45" y="100.29" width="30" height="48.71" rx="4" fill="currentColor" opacity="1.00"/><rect x="91" y="73.85" width="30" height="75.15" rx="4" fill="currentColor" opacity="0.92"/><rect x="137" y="73.72" width="30" height="75.28" rx="4" fill="currentColor" opacity="0.83"/><rect x="183" y="60.57" width="30" height="88.43" rx="4" fill="currentColor" opacity="0.74"/><rect x="229" y="51.08" width="30" height="97.92" rx="4" fill="currentColor" opacity="0.66"/><rect x="275" y="35.82" width="30" height="113.18" rx="4" fill="currentColor" opacity="0.57"/><rect x="321" y="32.33" width="30" height="116.67" rx="4" fill="currentColor" opacity="0.49"/></svg><span>Model errors</span></div>
+        <div class="summary">
+          <span class="small">Forecasting</span>
+          <h3>Predicting home energy use</h3>
+          <p>Compare seven models on household appliance data and explore the trade-offs behind the scores.</p>
+          <strong>Read case study <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong>
         </div>
-        <div class="wire-cube wire-cube-a">
-          <i class="cube-face cube-front"></i><i class="cube-face cube-back"></i>
-          <i class="cube-edge edge-one"></i><i class="cube-edge edge-two"></i>
-          <i class="cube-edge edge-three"></i><i class="cube-edge edge-four"></i>
+      </a>
+      <a class="case" href="sentiment.html">
+        <div class="thumb sentiment" aria-hidden="true"><svg viewBox="0 0 400 184" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="200" cy="92" r="72" stroke-dasharray="1 5" stroke-width="7" opacity=".48"/>
+        <circle cx="200" cy="92" r="60" stroke-width="8" opacity=".12"/>
+        <circle cx="200" cy="92" r="60" pathLength="100" stroke-dasharray="94.47 100" stroke-width="8" stroke-linecap="round" transform="rotate(-90 200 92)"/></svg>
+        <div class="accuracy"><b>94.47%</b>Accuracy</div></div>
+        <div class="summary">
+          <span class="small">Natural language processing</span>
+          <h3>Reading hotel reviews at scale</h3>
+          <p>What a 94.47% accuracy score tells a hotel team about the complaints it might miss.</p>
+          <strong>Read case study <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong>
         </div>
-        <div class="wire-cube wire-cube-b">
-          <i class="cube-face cube-front"></i><i class="cube-face cube-back"></i>
-          <i class="cube-edge edge-one"></i><i class="cube-edge edge-two"></i>
-          <i class="cube-edge edge-three"></i><i class="cube-edge edge-four"></i>
-        </div>
-        <span class="data-plane plane-a"><b>01</b><em>MODEL</em></span>
-        <span class="data-plane plane-b"><b>92%</b><em>SIGNAL</em></span>
-        <span class="data-plane plane-c"><b>∞</b><em>ITERATE</em></span>
-      </div>
-
-      <div class="container hero-grid">
-        <div class="hero-copy" data-depth-layer="2">
-          <div class="eyebrow reveal">
-            <span class="status-pulse" aria-hidden="true"></span>
-            Adelaide, Australia · Open to data, BI & applied-AI roles
-          </div>
-
-          <h1 id="hero-title" class="display-title reveal">
-            Designing solutions
-            <span>that make an impact.</span>
-          </h1>
-
-          <p class="hero-intro reveal">
-            AI Engineer and IT Data Analyst turning operational, financial and customer data into
-            <strong>decision-ready dashboards</strong>, reliable pipelines and applied machine-learning systems.
-          </p>
-
-          <div class="role-loop reveal" aria-label="Specialisms">
-            <span class="role-prefix">Focused on</span>
-            <span class="role-value" id="role-value">decision intelligence</span>
-          </div>
-
-          <div class="hero-actions reveal">
-            <a class="button button-primary magnetic" href="#projects">
-              Explore selected work
-              <span aria-hidden="true">↘</span>
-            </a>
-            <a class="button button-secondary" href="assets/Kusal-Bista-Profile.pdf" target="_blank" rel="noopener">
-              View profile PDF
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-
-          <div class="interaction-note reveal" aria-hidden="true"><span></span> Move through the interface</div>
-
-          <div class="hero-proof reveal" aria-label="Professional highlights">
-            <div>
-              <strong data-count="8" data-suffix="+">8+</strong>
-              <span>years across data, software & systems</span>
-            </div>
-            <div>
-              <strong data-count="37">37</strong>
-              <span>public GitHub repositories</span>
-            </div>
-            <div>
-              <strong data-count="2" data-suffix="×">2×</strong>
-              <span>hackathon recognition</span>
-            </div>
-          </div>
-        </div>
-
-        <aside class="hero-visual reveal" data-depth-layer="4" aria-label="Kusal Bista profile">
-          <div class="portrait-orbit" aria-hidden="true">
-            <span class="orbit orbit-one"></span>
-            <span class="orbit orbit-two"></span>
-            <span class="orbit-node node-a"></span>
-            <span class="orbit-node node-b"></span>
-            <span class="orbit-node node-c"></span>
-          </div>
-
-          <div class="portrait-card tilt-card depth-card">
-            <div class="portrait-frame">
-              <picture>
-                <source srcset="assets/kusal-bista.webp" type="image/webp">
-                <img
-                  src="assets/kusalb.png"
-                  width="800"
-                  height="800"
-                  alt="Portrait of Kusal Bista"
-                  loading="eager"
-                  fetchpriority="high"
-                  decoding="async">
-              </picture>
-              <div class="portrait-scan" aria-hidden="true"></div>
-            </div>
-
-            <div class="portrait-meta">
-              <div>
-                <span class="mono-label">CURRENT SIGNAL</span>
-                <strong>AI × Data × Business</strong>
-              </div>
-              <span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            </div>
-          </div>
-
-          <div class="floating-chip chip-one">
-            <span class="chip-icon">◆</span>
-            Power BI · SQL
-          </div>
-          <div class="floating-chip chip-two">
-            <span class="chip-icon">⌁</span>
-            LLMs · RAG
-          </div>
-          <div class="floating-chip chip-three">
-            <span class="chip-icon">↯</span>
-            Python · ETL
-          </div>
-        </aside>
-      </div>
-
-      <div class="hero-ribbon" aria-label="Core technologies">
-        <div class="ribbon-track">
-          <span>Power BI</span><i>✦</i><span>SQL</span><i>✦</i><span>Python</span><i>✦</i>
-          <span>Data Modelling</span><i>✦</i><span>ETL</span><i>✦</i><span>LLMs</span><i>✦</i>
-          <span>Deep Learning</span><i>✦</i><span>Django</span><i>✦</i><span>Oracle Fusion</span><i>✦</i>
-          <span aria-hidden="true">Power BI</span><i aria-hidden="true">✦</i><span aria-hidden="true">SQL</span><i aria-hidden="true">✦</i><span aria-hidden="true">Python</span><i aria-hidden="true">✦</i>
-          <span aria-hidden="true">Data Modelling</span><i aria-hidden="true">✦</i><span aria-hidden="true">ETL</span><i aria-hidden="true">✦</i><span aria-hidden="true">LLMs</span><i aria-hidden="true">✦</i>
-          <span aria-hidden="true">Deep Learning</span><i aria-hidden="true">✦</i><span aria-hidden="true">Django</span><i aria-hidden="true">✦</i><span aria-hidden="true">Oracle Fusion</span><i aria-hidden="true">✦</i>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad depth-section" id="impact" aria-labelledby="impact-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <span class="section-kicker">01 / What I deliver</span>
-            <h2 id="impact-title">From raw signals to<br><em>business decisions.</em></h2>
-          </div>
-          <p>
-            I work across the full decision stack—from source systems and data quality to models,
-            dashboards and stakeholder-ready narratives.
-          </p>
-        </div>
-
-        <div class="capability-grid">
-          <article class="capability-card reveal tilt-card depth-card">
-            <span class="card-index">01</span>
-            <div class="capability-icon" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <path d="M10 48V32M24 48V20M38 48V26M52 48V10"></path>
-                <path d="M7 51h50"></path>
-              </svg>
-            </div>
-            <h3>Decision intelligence</h3>
-            <p>Executive-ready Power BI products, semantic models and KPI systems that make complex operations understandable.</p>
-            <ul class="tag-list" aria-label="Decision intelligence skills">
-              <li>Power BI</li><li>DAX</li><li>SQL</li><li>Data modelling</li>
-            </ul>
-          </article>
-
-          <article class="capability-card reveal tilt-card depth-card">
-            <span class="card-index">02</span>
-            <div class="capability-icon" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <circle cx="18" cy="18" r="7"></circle>
-                <circle cx="46" cy="18" r="7"></circle>
-                <circle cx="32" cy="46" r="7"></circle>
-                <path d="M24 21l15 0M22 24l7 15M42 24l-7 15"></path>
-              </svg>
-            </div>
-            <h3>Applied AI</h3>
-            <p>Research-driven ML prototypes across LLM reasoning, NLP, forecasting, recommendations and computer vision.</p>
-            <ul class="tag-list" aria-label="Applied AI skills">
-              <li>PyTorch</li><li>TensorFlow</li><li>RAG</li><li>Time series</li>
-            </ul>
-          </article>
-
-          <article class="capability-card reveal tilt-card depth-card">
-            <span class="card-index">03</span>
-            <div class="capability-icon" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <path d="M12 18h16v12H12zM36 34h16v12H36z"></path>
-                <path d="M28 24h10a8 8 0 0 1 8 8v2M36 40H26a8 8 0 0 1-8-8v-2"></path>
-              </svg>
-            </div>
-            <h3>Data products</h3>
-            <p>Reliable ETL workflows, APIs and full-stack systems designed around maintainability, governance and real users.</p>
-            <ul class="tag-list" aria-label="Data product skills">
-              <li>Python</li><li>Django</li><li>REST APIs</li><li>PostgreSQL</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- <section class="section section-pad selected-work depth-section" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <h2 id="projects-title">High-value systems,<br><em>not demo clutter.</em></h2>
-          </div>
-          <p>
-            A curated mix of applied research, analytics and product engineering selected for technical depth and business relevance.
-          </p>
-        </div>
-
-        <div class="featured-projects">
-          <article class="featured-project reveal depth-panel">
-            <div class="project-visual visual-llm" aria-hidden="true">
-              <div class="terminal-window">
-                <div class="terminal-head"><i></i><i></i><i></i><span>reasoning_pipeline.py</span></div>
-                <div class="terminal-body">
-                  <p><span>01</span> query → retrieve(context)</p>
-                  <p><span>02</span> examples = few_shot.select()</p>
-                  <p><span>03</span> rationale = chain_of_thought()</p>
-                  <p><span>04</span> answer = llama.generate()</p>
-                  <p class="terminal-success"><span>✓</span> consistency evaluation complete</p>
-                </div>
-              </div>
-              <span class="visual-grid"></span>
-            </div>
-            <div class="project-copy">
-              <div class="project-number">P.01 · FEATURED AI RESEARCH</div>
-              <h3>Improving LLaMA consistency on mathematical reasoning</h3>
-              <p>
-                A research workflow exploring chain-of-thought prompting, retrieval-augmented generation
-                and few-shot examples for mathematical word problems using LLaMA and GSM8K.
-              </p>
-              <div class="project-outcomes">
-                <span>LLM evaluation</span><span>RAG pipeline</span><span>Prompt strategy</span>
-              </div>
-              <a class="text-link" href="https://github.com/Kusalb/Improving_consistency_of_llama" target="_blank" rel="noopener">
-                Inspect the research repository <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="featured-project featured-project-reverse reveal depth-panel">
-            <div class="project-visual visual-energy" aria-hidden="true">
-              <svg viewBox="0 0 700 420" preserveAspectRatio="none">
-                <defs>
-                  <linearGradient id="energy-fill" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0" stop-color="currentColor" stop-opacity=".35"></stop>
-                    <stop offset="1" stop-color="currentColor" stop-opacity="0"></stop>
-                  </linearGradient>
-                </defs>
-                <path class="chart-grid" d="M0 70H700M0 140H700M0 210H700M0 280H700M0 350H700M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420"></path>
-                <path class="chart-area" d="M0 340 C55 305 80 318 125 265 S205 220 250 245 S330 130 380 180 S450 130 495 155 S575 62 620 105 S670 45 700 68 L700 420 L0 420 Z"></path>
-                <path class="chart-line" d="M0 340 C55 305 80 318 125 265 S205 220 250 245 S330 130 380 180 S450 130 495 155 S575 62 620 105 S670 45 700 68"></path>
-              </svg>
-              <div class="model-pills">
-                <span>ARIMA</span><span>RF</span><span>LSTM</span><span class="active">ConvLSTM</span>
-              </div>
-            </div>
-            <div class="project-copy">
-              <div class="project-number">P.02 · FORECASTING</div>
-              <h3>Household energy-demand forecasting</h3>
-              <p>
-                Built and compared classical and deep-learning models for low-energy-house demand,
-                including ARIMA, Random Forest, LSTM and ConvLSTM, with model selection grounded in evaluation metrics.
-              </p>
-              <div class="project-outcomes">
-                <span>Time-series validation</span><span>Model comparison</span><span>Feature analysis</span>
-              </div>
-              <a class="text-link" href="https://github.com/Kusalb/predict_future_energy_use_in_household" target="_blank" rel="noopener">
-                Explore notebooks and methodology <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="featured-project reveal depth-panel">
-            <div class="project-visual visual-bi" aria-hidden="true">
-              <div class="dashboard-shell">
-                <div class="dashboard-side">
-                  <span></span><span></span><span></span><span></span>
-                </div>
-                <div class="dashboard-main">
-                  <div class="dashboard-metrics">
-                    <i></i><i></i><i></i>
-                  </div>
-                  <div class="dashboard-charts">
-                    <div class="mini-bars"><b></b><b></b><b></b><b></b><b></b><b></b></div>
-                    <div class="mini-donut"></div>
-                  </div>
-                  <div class="dashboard-table"><span></span><span></span><span></span><span></span></div>
-                </div>
-              </div>
-            </div>
-            <div class="project-copy">
-              <div class="project-number">P.03 · ENTERPRISE ANALYTICS</div>
-              <h3>Aged-care decision intelligence</h3>
-              <p>
-                Business-facing analytics spanning operations, resident services and financial performance:
-                unified data pipelines, trusted KPI definitions and leadership dashboards for faster decisions.
-              </p>
-              <div class="project-outcomes">
-                <span>Power BI</span><span>Multi-system ETL</span><span>Data governance</span>
-              </div>
-              <span class="confidential-note">Professional work · implementation details confidential</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section> -->
-
-    <section class="section section-pad github-lab depth-section" id="github" aria-labelledby="github-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <span class="section-kicker">02 / Open-source lab</span>
-            <h2 id="github-title">Top 10 builds.</h2>
-          </div>
-          <div class="github-heading-meta">
-            <p>Ten high-signal repositories spanning applied AI, forecasting, NLP, accessible products and production-minded software.</p>
-            <a class="text-link" href="https://github.com/kusalb" target="_blank" rel="noopener">
-              Enter the complete archive <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="lab-deck reveal depth-panel" id="project-carousel" aria-roledescription="carousel" aria-label="Top ten selected GitHub projects">
-          <div class="lab-deck-header">
-            <div class="lab-deck-identity">
-              <i aria-hidden="true"></i>
-              <span>KB / RESEARCH ARCHIVE</span>
-            </div>
-            <div class="lab-deck-status">
-              <span>STATIC COLLECTION</span>
-              <strong>10 SIGNALS</strong>
-            </div>
-          </div>
-
-          <div class="lab-slider-shell">
-            <button class="lab-nav lab-nav-prev" id="project-previous" type="button" aria-label="Previous project">
-              <span aria-hidden="true">←</span>
-            </button>
-
-            <div class="lab-viewport" id="project-viewport" tabindex="0" aria-live="polite">
-              <div class="lab-track" id="github-grid"></div>
-            </div>
-
-            <button class="lab-nav lab-nav-next" id="project-next" type="button" aria-label="Next project">
-              <span aria-hidden="true">→</span>
-            </button>
-          </div>
-
-          <div class="lab-deck-footer">
-            <div class="lab-pagination" id="project-pagination" aria-label="Choose project"></div>
-            <div class="lab-readout" aria-hidden="true">
-              <strong id="project-current">01</strong>
-              <span>/ 10</span>
-            </div>
-            <div class="lab-progress" aria-hidden="true"><span id="project-progress"></span></div>
-          </div>
-
-          <p class="lab-instruction">Drag the deck, use the arrow keys, or select a numbered signal.</p>
-        </div>
-
-        <div class="github-profile-card reveal" id="github-profile-card">
-          <div>
-            <span class="mono-label">GITHUB / KUSALB</span>
-            <h3>Building in public since 2017.</h3>
-          </div>
-          <div class="github-stats" aria-label="GitHub profile statistics">
-            <div><strong id="repo-count">37</strong><span>public repos</span></div>
-            <div><strong id="follower-count">59</strong><span>followers</span></div>
-            <div><strong id="github-location">Adelaide</strong><span>location</span></div>
-          </div>
-          <a class="button button-secondary magnetic" href="https://github.com/kusalb" target="_blank" rel="noopener">Explore all repositories ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad experience-section depth-section" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <span class="section-kicker">03 / Experience</span>
-            <h2 id="experience-title">Technical depth,<br><em>operational context.</em></h2>
-          </div>
-          <p>
-            My edge is range: software engineering, finance operations, workforce systems, aged care and stakeholder-facing analytics.
-          </p>
-        </div>
-
-        <div class="experience-layout">
-          <div class="timeline" id="experience-timeline"></div>
-
-          <aside class="experience-aside reveal">
-            <span class="mono-label">EDUCATION</span>
-            <div class="education-card">
-              <span>2023—2025</span>
-              <h3>Master of Artificial Intelligence & Machine Learning</h3>
-              <p>University of Adelaide</p>
-            </div>
-            <div class="education-card">
-              <span>2015—2019</span>
-              <h3>B.Sc. Computer Science & IT</h3>
-              <p>Deerwalk Institute of Technology</p>
-            </div>
-            <div class="education-card">
-              <span>2025</span>
-              <h3>Professional Year — Computer Science</h3>
-              <p>Performance Education</p>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad credentials-section depth-section" id="credentials" aria-labelledby="credentials-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <span class="section-kicker">04 / Credentials</span>
-            <h2 id="credentials-title">Always learning.<br><em>Always shipping.</em></h2>
-          </div>
-          <p>
-          </p>
-        </div>
-
-        <div class="credential-grid" id="credential-grid"></div>
-
-        <div class="credential-note reveal">
-          <span aria-hidden="true">ⓘ</span>
-          Currently working on more certificates.
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad about-section depth-section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-statement reveal">
-          <span class="section-kicker">05 / About</span>
-          <h2 id="about-title">
-            I translate between
-            <em>models, systems and people.</em>
-          </h2>
-        </div>
-
-        <div class="about-copy reveal">
-          <p class="about-lead">
-            I’m a self-driven AI/ML graduate and data professional with a software-engineering foundation
-            and hands-on experience inside operational teams.
-          </p>
-          <p>
-            That combination shapes how I work: understand the process, challenge the data, design the model,
-            and communicate the decision. I care about useful systems—not technology for its own sake.
-          </p>
-          <p>
-            Before moving into Australian aged-care analytics and finance systems, I built Django products,
-            led engineering work, taught programming and contributed to research and hackathon teams in Nepal.
-          </p>
-
-          <div class="about-values">
-            <div><span>01</span><strong>Evidence over theatre</strong></div>
-            <div><span>02</span><strong>Simple interfaces, rigorous systems</strong></div>
-            <div><span>03</span><strong>Responsible, human-centred AI</strong></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="container contact-shell reveal">
-        <span class="section-kicker">06 / Start a conversation</span>
-        <h2 id="contact-title">Have a hard data problem?</h2>
-        <p>Let’s turn it into a clear, useful system.</p>
-
-        <div class="contact-actions">
-          <a class="button button-light magnetic" href="mailto:kusal.more@gmail.com">
-            kusal.more@gmail.com
-            <span aria-hidden="true">↗</span>
-          </a>
-          <button class="button button-outline-light" id="copy-email" type="button" data-email="kusal.more@gmail.com">
-            Copy email
-          </button>
-        </div>
-
-        <div class="contact-links">
-          <a href="https://github.com/kusalb" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/kusal-bista-657422132/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="assets/Kusal-Bista-Profile.pdf" target="_blank" rel="noopener">Profile PDF ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <a class="brand" href="#top" aria-label="Back to top">
-          <span class="brand-mark">KB</span><span class="brand-dot" aria-hidden="true"></span>
-        </a>
-        <p>AI Engineer · IT Data Analyst · Adelaide, Australia</p>
-      </div>
-      <p>© <span id="year"></span> Kusal Bista. Built for clarity, speed and impact.</p>
+      </a>
     </div>
-  </footer>
-
-  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><span>↑</span><i></i></button>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="data.js"></script>
-  <script src="main.js"></script>
+  </section>
+  <section class="wash" id="github" aria-labelledby="repo-title">
+    <div class="wrap section">
+      <p class="eyebrow"><span>02</span>Open source</p>
+      <div class="row">
+        <h2 id="repo-title">Research &amp; code</h2>
+        <a class="link" href="https://github.com/Kusalb?tab=repositories" target="_blank" rel="noopener">All repositories <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <div class="filter" role="group" aria-label="Filter repositories" hidden>
+        <button type="button" aria-pressed="true">All</button>
+        <button type="button" aria-pressed="false">AI</button>
+        <button type="button" aria-pressed="false">Data</button>
+        <button type="button" aria-pressed="false">Software</button>
+        <output aria-live="polite"></output>
+      </div>
+      <ul class="repos">
+        <li data-field="AI"><a href="https://github.com/Kusalb/Improving_consistency_of_llama" target="_blank" rel="noopener">
+          <div><h3>Mathematical reasoning with LLaMA</h3><p>Building and adapting maths problems to test consistency across prompts.</p></div>
+          <span>GSM8K · Python</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+        <li data-field="Data"><a href="https://github.com/Kusalb/predict_future_energy_use_in_household" target="_blank" rel="noopener">
+          <div><h3>Household energy forecasting</h3><p>Comparing classical, tree-based and neural models for appliance demand.</p></div>
+          <span>Time series</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+        <li data-field="AI"><a href="https://github.com/Kusalb/basket_recommendation_using_collaborative_filtering" target="_blank" rel="noopener">
+          <div><h3>Basket recommendations</h3><p>Using patterns in previous baskets to recommend items.</p></div>
+          <span>Collaborative filtering</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+        <li data-field="Data"><a href="https://github.com/Kusalb/tripadvisor_hotel_review_sentiment_analysis" target="_blank" rel="noopener">
+          <div><h3>Hotel review sentiment</h3><p>Comparing lexicon scores with a support vector classifier.</p></div>
+          <span>NLP · scikit-learn</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+        <li data-field="AI"><a href="https://github.com/Kusalb/fruit_classification_cnn" target="_blank" rel="noopener">
+          <div><h3>Fruit image classification</h3><p>Testing dropout, data augmentation and transfer learning.</p></div>
+          <span>CNN · ResNet18</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+        <li data-field="Software"><a href="https://github.com/Kusalb/Abilis" target="_blank" rel="noopener">
+          <div><h3>Abilis accessibility prototype</h3><p>Pairing a Django application with recurrent network experiments.</p></div>
+          <span>Django · RNN</span><svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="wrap section split" id="experience" aria-labelledby="experience-title">
+    <div>
+      <p class="eyebrow"><span>03</span>Career</p>
+      <h2 id="experience-title">Experience</h2>
+      <dl class="skills">
+        <div><dt>Business intelligence</dt><dd>Power BI, DAX, SQL Server, SSRS</dd></div>
+        <div><dt>Data engineering</dt><dd>Python, pandas, SQL, SSIS, PostgreSQL</dd></div>
+        <div><dt>Machine learning</dt><dd>scikit-learn, TensorFlow, PyTorch</dd></div>
+      </dl>
+      <a class="btn secondary" href="assets/Kusal-Bista-Profile.pdf" download="Kusal-Bista-Resume.pdf"><svg class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download résumé</a>
+    </div>
+    <div class="timeline">
+      <details open>
+        <summary><span class="dates">May 2026 – Present</span><strong>IT Data Analyst</strong><span>Helping Hand Aged Care</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I build Power BI dashboards and SQL Server reports for finance, operations and compliance. I automated a weekly reporting workflow with Python and led the migration of more than 3,000 care records.</p><small>Part-time · Adelaide</small>
+      </details>
+      <details>
+        <summary><span class="dates">Sep 2025 – Present</span><strong>Accounts Receivable Officer</strong><span>Helping Hand Aged Care</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I support billing for over 7,000 residents. I built a Python tool to generate Home Care statements and cut processing delays by 15%. Data checks and root cause analysis reduced receivables errors by 40%.</p><small>Part-time · Adelaide</small>
+      </details>
+      <details>
+        <summary><span class="dates">Dec 2023 – Aug 2025</span><strong>Acting Rostering Officer &amp; Accounts Officer</strong><span>Greek Orthodox Community of South Australia</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I managed rosters for over 150 staff across four care houses. I built Power BI dashboards and redesigned reconciliation and reporting, cutting month-end processing time by 30% across 12 billing cycles.</p><small>Adelaide</small>
+      </details>
+      <details>
+        <summary><span class="dates">Mar 2022 – Jan 2023</span><strong>ICT Systems Developer</strong><span>Gaaubesi Logistics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I built an HR system for over 200 employees with Django, Python and REST APIs. Automating the workflows halved administrative overhead.</p><small>Kathmandu</small>
+      </details>
+      <details>
+        <summary><span class="dates">Dec 2017 – Feb 2022</span><strong>ICT Systems Developer to CTO</strong><span>Logispark Technology</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I developed data pipelines for more than five clients, mentored four developers and took on responsibility for architecture and delivery as CTO in January 2020.</p><small>Kathmandu</small>
+      </details>
+      <details>
+        <summary><span class="dates">Jun 2017 – Sep 2017</span><strong>Data Visualisation Intern</strong><span>Deerwalk Institute of Technology</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+        <p>I collected data for research projects and developed web applications using Python and Django.</p><small>Kathmandu</small>
+      </details>
+    </div>
+  </section>
+  <section class="wash" id="about" aria-labelledby="about-title">
+    <div class="wrap section split">
+      <div>
+        <p class="eyebrow"><span>04</span>Background</p>
+        <h2 id="about-title">About me</h2>
+        <p>I started out building software in Kathmandu. After moving to Adelaide, I worked in rostering and finance, where I saw how a missing record could delay an invoice or a payroll check.</p>
+        <p>That experience shapes how I build reports today. I start with the decision someone needs to make, then work back to the data they need to trust.</p>
+        <a href="photography.html" class="link"><svg class="icon camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3zM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg> My photography <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="education">
+        <h3>Education</h3>
+        <p><strong>Master of Artificial Intelligence and Machine Learning</strong>University of Adelaide · 2025</p>
+        <p><strong>BSc in Computer Science and Information Technology</strong>DWIT College, Tribhuvan University · 2019</p>
+        <p><strong>Professional Year in Computer Science</strong>Performance Education · 2025</p>
+        <details id="credentials">
+          <summary><strong>Credentials</strong><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+          <a class="credential" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=134A09A56A718BA52A85F53AE8C7AA548494906EA93A76DB30E7A6FAF6696FFC" target="_blank" rel="noopener">Oracle Fusion Cloud Applications HCM Process Essentials Certified — Rel 1 <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E95A417AE075366DCA1C334B0DC1DE9510B9C8D5F24F98CB5AE66B61D5896337" target="_blank" rel="noopener">Oracle Fusion AI Agent Studio <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://www.coursera.org/account/accomplishments/specialization/PIS9GBLO07G7" target="_blank" rel="noopener">Google Business Intelligence <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://www.coursera.org/account/accomplishments/verify/UQ8STN8PF91P" target="_blank" rel="noopener">Data Models and Pipelines <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://www.coursera.org/account/accomplishments/verify/UPPBBCV7VSSC" target="_blank" rel="noopener">Decisions, Decisions: Dashboards and Reports <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://skillsoft.digitalbadges.skillsoft.com/2e2ca9ff-ba66-466a-adc2-bf7d6da516b9" target="_blank" rel="noopener">Building Trust with Business Ethics <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://skillsoft.digitalbadges.skillsoft.com/70fe7a38-1af4-4cde-b2d3-fb2c59b4b8db" target="_blank" rel="noopener">Mastering Teamwork for Effective Collaboration <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="credential" href="https://skillsoft.digitalbadges.skillsoft.com/145f73e0-912e-4aad-ab5b-40d28761b6be" target="_blank" rel="noopener">Managing a Hybrid Team Successfully <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section contact" id="contact" aria-labelledby="contact-title">
+    <div>
+      <p class="eyebrow"><span>05</span>Contact</p>
+      <h2 id="contact-title">Let’s talk<span>.</span></h2>
+      <p>I’m open to data, business intelligence and applied AI roles in Adelaide.</p>
+    </div>
+    <div>
+      <div class="email"><a href="mailto:kusal.more@gmail.com">kusal.more@gmail.com</a>
+        <button class="round copy" type="button" aria-label="Copy email address" hidden><svg class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v12H9zM15 6V3H3v13h3"/></svg><svg class="icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></button>
+        <span class="status" role="status"></span>
+      </div>
+      <div class="social"><a class="link" href="https://www.linkedin.com/in/kusal-bista-657422132/" target="_blank" rel="noopener">LinkedIn <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="https://github.com/Kusalb" target="_blank" rel="noopener">GitHub <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="assets/Kusal-Bista-Profile.pdf" target="_blank" rel="noopener">Résumé (PDF) <svg class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <span>© <span id="year">2026</span> Kusal Bista</span>
+  <a href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+</footer>
 </body>
 </html>
