@@ -2,16 +2,15 @@
 
 [Personal website](https://kusalbista.com.np/) built with static HTML, CSS and JavaScript. No build step, API credentials or package installation are needed.
 
-## Preview and check
+## Open the site
 
-Run these commands from the repository root with Python 3.
+Open `index.html` directly in a browser. If you downloaded a ZIP, extract the entire folder first. Keep the HTML, CSS, JavaScript and assets together. All pages are static. GitHub Pages serves the files as committed.
 
-```sh
-python3 tests/check_site.py
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+Filters, the gallery viewer and theme switching run in the browser. The projects, case studies and model results are readable with JavaScript disabled. Fonts, images, styles and the résumé are local files. Following an external link such as a GitHub notebook requires an internet connection.
 
-Visit [the local homepage](http://127.0.0.1:8000/). The check catches broken local links, missing fragments, duplicate IDs, missing assets and sitemap mismatches. It does not contact external sites.
+## Optional checks
+
+If Python 3 is installed, run `python3 tests/check_site.py` to check links, fragments, assets, metadata and sitemap entries. Python is optional and has no role in serving the website.
 
 ## Content and behaviour
 

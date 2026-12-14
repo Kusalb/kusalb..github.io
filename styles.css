@@ -204,9 +204,6 @@ th:first-child { text-align: left }
 td:last-child { color: var(--accent); font-weight: 700 }
 .next { margin-top: 65px; border-top: 1px solid var(--stroke); padding-top: 28px; flex-wrap: wrap }
 .next .link { font-size: 1.2rem }
-.error-page { min-height: 100svh; display: grid; place-items: center; padding: 32px }
-.error-card h1 { font-size: 3.4rem; margin: 20px 0 }
-.error-card .btn { margin-top: 25px }
 @media (max-width: 1050px) {
   :root { --pad: 4.7vw }
   .intro { grid-template-columns: 56% 41% }

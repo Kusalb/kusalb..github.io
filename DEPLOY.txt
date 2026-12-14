@@ -1,10 +1,12 @@
 GitHub Pages serves kusalbista.com.np from the root of Design-update.
-Check the Pages settings before changing the publication branch.
 
-For a local preview, run the following commands from the repository root.
+Preview
+Extract the full repository if you downloaded a ZIP. Open index.html
+directly in a browser. No server, package installation or build is required.
 
-python3 tests/check_site.py
-python3 -m http.server 8000 --bind 127.0.0.1
+Publishing
+Keep index.html, CNAME and .nojekyll at the root of the publishing branch.
+Keep the assets directory and the other HTML, CSS and JavaScript files
+in their existing locations. GitHub Pages serves these files directly.
 
-Open http://127.0.0.1:8000/ and review the site.
-Preserve CNAME and .nojekyll when publishing. No build step is needed.
+The script in tests is an optional development check only.
