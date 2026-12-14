@@ -1,30 +1,50 @@
-# Kusal Bista | Data and AI portfolio
+# Kusal Bista — AI & Data Portfolio
 
-[Personal website](https://kusalbista.com.np/) built with static HTML, CSS and JavaScript. No build step, API credentials or package installation are needed.
+A zero-build portfolio designed for GitHub Pages. It uses semantic HTML, modern CSS and framework-free JavaScript only.
 
-## Open the site
+## What makes this version different
 
-Open `index.html` directly in a browser. If you downloaded a ZIP, extract the entire folder first. Keep the HTML, CSS, JavaScript and assets together. All pages are static. GitHub Pages serves the files as committed.
+- A bespoke **Research Signal Deck** instead of a generic project-card grid
+- Six deliberately selected repositories, each with its own animated data instrument
+- Numbered pagination, previous/next controls, keyboard navigation and touch dragging
+- Project-specific visuals for LLM reasoning, energy forecasting, recommendation networks, sentiment analysis, computer vision and accessibility
+- A vertical scroll telemetry rail plus a custom native scrollbar
+- Pointer-reactive 3D hero scene, data core, wireframe geometry and floating telemetry
+- Dimensional case-study panels, credential cards and timeline details
+- Persistent light and dark themes
+- Responsive mobile behaviour and full `prefers-reduced-motion` support
 
-Filters, the gallery viewer and theme switching run in the browser. The projects, case studies and model results are readable with JavaScript disabled. Fonts, images, styles and the résumé are local files. Following an external link such as a GitHub notebook requires an internet connection.
+## Motion-performance architecture
 
-## Optional checks
+The animation system is intentionally restrained outside the viewport:
 
-If Python 3 is installed, run `python3 tests/check_site.py` to check links, fragments, assets, metadata and sitemap entries. Python is optional and has no role in serving the website.
+- Scroll updates are batched through `requestAnimationFrame`
+- Off-screen sections pause their CSS animations
+- The neural canvas stops completely when the hero is not visible
+- The neural canvas is capped near 30 fps and uses a reduced node count on mobile
+- Pointer tilt is updated once per frame and element bounds are cached during interaction
+- The custom cursor renders only while it is moving
+- Reveal animations use transform and opacity rather than blur
+- Hidden browser tabs pause continuous CSS and canvas motion
 
-## Content and behaviour
+## Portfolio content
 
-- `index.html` contains the introductory copy, career outcomes, case study links, public repositories, timeline, education and credentials. All six repositories remain visible without scripts. The number shown by the filter is calculated from visible rows.
-- `care-data.html` describes a migration without publishing care records. Keep the process diagram free of confidential information.
-- `energy.html` lists the saved error measurements from [the energy notebook](https://github.com/Kusalb/predict_future_energy_use_in_household/blob/main/time_series_energy_prediction_using_ARIMA_LSTM_ConvLSTM.ipynb). Each CSS bar uses the corresponding score on a 0–100 scale. The controls in `data.js` distinguish evaluation methods. Reused windows cannot establish future performance.
-- `sentiment.html` gives the context and limitations of the [hotel review experiment](https://github.com/Kusalb/tripadvisor_hotel_review_sentiment_analysis/blob/main/hotel_review_sentiment_analysis.ipynb). These pages display notebook results without training models in the browser.
-- `main.js` controls the theme, mobile menu, repository filter, local Adelaide time and clipboard feedback. `styles.css` includes the light and dark palettes and honours reduced motion.
-- `photography.html` contains each photograph once in the gallery. Use a WebP preview and a link to the full JPEG. Filters and the native modal viewer read the same markup.
-- `assets/Kusal-Bista-Profile.pdf` is the public résumé. Check text, annotations and embedded links for personal or third-party contact details before replacing it.
-- The local typefaces and their SIL Open Font Licenses are in `assets/fonts/`. Social cards use `assets/preview.jpg`.
+- Three high-value featured case studies
+- Six selected open-source projects in the slider
+- Six selected project records are stored locally in `data.js`
+- Experience, education and eight certification records
+- Downloadable professional profile PDF
+- SEO metadata, social-sharing image and Schema.org structured data
 
-## Before publishing
+## Technology
 
-Check the navigation with a keyboard and at phone width, switch themes, filter repositories and model results, download the résumé, and open and close a photograph. Verify every new public page has a canonical URL and an entry in `sitemap.xml`.
+The deployed website requires only:
 
-GitHub Pages currently uses the root of the `Design-update` branch. Keep `CNAME` and `.nojekyll` in the root. Changes merged into the publishing branch can update the live website.
+- `index.html`
+- `styles.css`
+- `data.js`
+- `main.js`
+- Static images and documents
+
+There is no React, Vite, npm, Python, server, database, runtime API request or build step.
+

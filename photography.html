@@ -3,13 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A cinematic photography portfolio by Kusal Bista — coastal landscapes, city streets and portraits.">
+  <meta name="description" content="A cinematic photography portfolio by Kusal Bista — landscapes, streets, portraits and architectural stories.">
   <meta name="author" content="Kusal Bista">
   <meta name="theme-color" content="#0b0b0a">
 
   <title>Kusal Bista — Photography</title>
 
-  <meta property="og:image" content="https://kusalbista.com.np/assets/photos/1.webp">
   <link rel="canonical" href="https://kusalbista.com.np/photography.html">
   <link rel="icon" type="image/svg+xml" href="icon-kb.svg">
 
@@ -18,11 +17,12 @@
   <meta property="og:description" content="Stories shaped by light, place and human presence.">
   <meta property="og:url" content="https://kusalbista.com.np/photography.html">
 
-  <link rel="stylesheet" href="fonts.css?v=e00293b201">
-  <link rel="stylesheet" href="photography.css?v=46dab7a174">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap">
+  <link rel="stylesheet" href="photography.css">
 </head>
 <body>
-  <noscript><p class="simple-back"><a href="index.html">Main portfolio</a></p></noscript>
   <a class="skip-link" href="#work">Skip to selected work</a>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
@@ -37,13 +37,12 @@
         <a href="#work">Selected work</a>
         <a href="#about">Approach</a>
         <a href="#contact">Enquiries</a>
-        <a class="mobile-back" href="index.html">Main portfolio</a>
       </div>
 
-      <a class="back-link" href="index.html">Main portfolio</a>
+      <a class="back-link" href="index.html">Main portfolio ↙</a>
 
       <button
-        class="menu-button" hidden
+        class="menu-button"
         id="menu-button"
         type="button"
         aria-label="Open menu"
@@ -57,13 +56,13 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-media" aria-hidden="true">
-        <img id="hero-image" fetchpriority="high" src="assets/photos/1.webp" alt="">
+        <img id="hero-image" src="assets/photos/1.jpg" alt="">
       </div>
 
       <div class="hero-content">
         <div>
           <p class="hero-kicker">Adelaide · Available worldwide</p>
-          <h1 id="hero-title">Light.<span>Place.</span>Life.</h1>
+          <h1 id="hero-title">Light.<span>Place.</span>Human.</h1>
         </div>
 
         <div class="hero-side">
@@ -87,10 +86,12 @@
 
       <div class="intro-copy reveal">
         <p class="lead">
-          On the water, a sunset breaks into ribbons of gold. Further along the river, the lights come on.
+          Photography is an act of attention: noticing the shape of silence,
+          the architecture of light and the fleeting gestures that reveal who we are.
         </p>
         <p>
-          I look for the same play of colour in a passing tram, a shopfront after dark and the blue behind a dog on the beach.
+          This portfolio brings together personal and commissioned visual stories.
+          Each frame is composed to feel immediate now—and resonant years from now.
         </p>
       </div>
     </section>
@@ -102,61 +103,16 @@
           <h2 id="work-title">A study in atmosphere.</h2>
         </div>
 
-        <div class="filters" hidden aria-label="Filter photographs">
-          <button class="filter active" type="button" aria-pressed="true" data-filter="all">All</button>
-          <button class="filter" type="button" aria-pressed="false" data-filter="landscape">Landscape</button>
-          <button class="filter" type="button" aria-pressed="false" data-filter="street">Street</button>
-          <button class="filter" type="button" aria-pressed="false" data-filter="portrait">Portrait</button>
+        <div class="filters" aria-label="Filter photographs">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="landscape">Landscape</button>
+          <button class="filter" type="button" data-filter="street">Street</button>
+          <button class="filter" type="button" data-filter="portrait">Portrait</button>
+          <button class="filter" type="button" data-filter="architecture">Architecture</button>
         </div>
       </div>
 
-      <div class="gallery" id="gallery" aria-live="polite">
-        <figure class="work" data-category="landscape">
-          <a href="assets/photos/1.jpg" aria-label="View Last light">
-            <img loading="lazy" decoding="async" src="assets/photos/1.webp" alt="Golden sunlight streaking across waves beneath a cloudy sky">
-          </a>
-          <figcaption class="work-meta">
-            <div><strong>Last light</strong><span>Sunset over rippling water</span></div>
-            <i aria-hidden="true">↗</i>
-          </figcaption>
-        </figure>
-        <figure class="work" data-category="landscape">
-          <a href="assets/photos/2.jpg" aria-label="View Along the river">
-            <img loading="lazy" decoding="async" src="assets/photos/2.webp" alt="Illuminated arches on the bank of a river at sunset">
-          </a>
-          <figcaption class="work-meta">
-            <div><strong>Along the river</strong><span>Dusk on the waterfront</span></div>
-            <i aria-hidden="true">↗</i>
-          </figcaption>
-        </figure>
-        <figure class="work" data-category="street">
-          <a href="assets/photos/3.jpg" aria-label="View On the causeway">
-            <img loading="lazy" decoding="async" src="assets/photos/3.webp" alt="A horse pulling a green double-decker tram along a seaside track">
-          </a>
-          <figcaption class="work-meta">
-            <div><strong>On the causeway</strong><span>Horse-drawn tram</span></div>
-            <i aria-hidden="true">↗</i>
-          </figcaption>
-        </figure>
-        <figure class="work" data-category="street">
-          <a href="assets/photos/4.jpg" aria-label="View After dark">
-            <img loading="lazy" decoding="async" src="assets/photos/4.webp" alt="A turquoise bicycle outside a shop illuminated by red lights">
-          </a>
-          <figcaption class="work-meta">
-            <div><strong>After dark</strong><span>A bicycle in neon light</span></div>
-            <i aria-hidden="true">↗</i>
-          </figcaption>
-        </figure>
-        <figure class="work" data-category="portrait">
-          <a href="assets/photos/5.jpg" aria-label="View Sea breeze">
-            <img loading="lazy" decoding="async" src="assets/photos/5.webp" alt="A dog looking out across the blue water from the beach">
-          </a>
-          <figcaption class="work-meta">
-            <div><strong>Sea breeze</strong><span>At the beach</span></div>
-            <i aria-hidden="true">↗</i>
-          </figcaption>
-        </figure>
-      </div>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
     </section>
 
     <div class="marquee" aria-hidden="true">
@@ -176,7 +132,7 @@
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="about-media">
-        <img id="about-image" loading="lazy" src="assets/photos/2.webp" alt="Colourful arches reflected in the water at dusk">
+        <img id="about-image" src="assets/photos/2.jpg" alt="Featured photography portfolio image">
       </div>
 
       <div class="about-copy reveal">
@@ -227,27 +183,30 @@
     </div>
   </footer>
 
-  <dialog
+  <div
     class="lightbox"
     id="lightbox"
-    aria-label="Photograph viewer">
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photograph viewer"
+    aria-hidden="true">
 
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close viewer">×</button>
     <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photograph">←</button>
 
     <div class="lightbox-stage">
-      <img id="lightbox-image" alt="">
+      <img id="lightbox-image" src="" alt="">
     </div>
 
-    <div class="lightbox-info" aria-live="polite">
+    <div class="lightbox-info">
       <div class="lightbox-count" id="lightbox-count"></div>
-      <p id="lightbox-title"></p>
+      <h3 id="lightbox-title"></h3>
       <p id="lightbox-detail"></p>
     </div>
 
     <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next photograph">→</button>
-  </dialog>
+  </div>
 
-  <script src="photography.js?v=7c4c748b1c"></script>
+  <script src="photography.js"></script>
 </body>
 </html>
