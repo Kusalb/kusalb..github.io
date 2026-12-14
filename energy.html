@@ -10,7 +10,7 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://kusalbista.com.np/energy.html">
   <link rel="icon" href="icon-kb.svg" type="image/svg+xml">
-  <link rel="manifest" href="site.webmanifest">
+  <link rel="manifest" href="site.webmanifest?v=6db8f85562">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Predicting home energy use | Kusal Bista">
   <meta property="og:description" content="Compare seven models on household appliance data and explore the trade-offs behind the scores.">
@@ -31,9 +31,9 @@
     root.dataset.theme = ['light','dark'].includes(preference) ? preference :
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   </script>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="fonts.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=d20ff4d298">
+  <link rel="stylesheet" href="fonts.css?v=e00293b201">
+  <script src="main.js?v=bf8a9b3d9e" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -93,7 +93,7 @@
       </ul>
       <figcaption aria-live="polite">The notebook reports seven scores. Only ARIMA used a rolling forecast on later observations.</figcaption>
     </figure>
-    <script defer src="data.js"></script>
+    <script defer src="data.js?v=e2de807ae4"></script>
     <h2>Why the split matters</h2>
     <p>For ARIMA, I trained on the first 15,788 readings and predicted one step at a time across 3,947 later readings. Each prediction used only the history available at that step.</p>
     <p>For four regression models I used a random 80/20 split. That tests predictions for individual observations but allows training rows from later dates. The neural network code builds both training and evaluation windows from the same series. Its error estimates can be optimistic.</p>
